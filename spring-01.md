@@ -20,7 +20,7 @@ public static void main(String[] args) {
 getter, setter 필요
 
 xml 파일
-//<beans>   
+<beans>   
 <bean id="calculator" class="com.javalec.ex.Calculator" />   
 <bean id="myCalculator" class="com.javalec.ex.MyCalculator">   
   <property name="calculator">   
