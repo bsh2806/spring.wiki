@@ -1,3 +1,4 @@
+<!--
 프레임워크
   : 특정한 목적에 맞게 프로그래밍을 쉽게 하기 위한 약속.
 
@@ -138,3 +139,4 @@ Student student1 = ctx.getBean("student", Student.class);
 Student student2 = ctx.getBean("student", Student.class);   
 위의 student1, student2의 객체는 같은 개체이다. 객체를 빈에서 만들었기 때문.
 
+-->
